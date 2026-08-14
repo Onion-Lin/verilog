@@ -20,6 +20,6 @@ module full_adder_gate(
   );
   
   assign sum = sumh ^ cin;
-  assign cout = (carry & cin);
+  assign cout = carry | (sumh & cin);;
 
 endmodule
