@@ -1,0 +1,140 @@
+{
+  "version": 1,
+  "skills": {
+    "lark-approval": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "5a74e5d61230e5e9700837950847f881b306b71e196a9d8398a6f95ad7fb21b3"
+    },
+    "lark-apps": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "89f426731a5464c6e3b544adf427df42958d60c4b8440f861ce8a206e6b05733"
+    },
+    "lark-attendance": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "45c8ec357a987fa755b57a757ad01d00c32a5a6e3eb96d3902d8851aad6f8528"
+    },
+    "lark-base": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "5ab8df1c946e87ad923e1751933ed80f22f0b17c8149d5358c6ddaf722b696ed"
+    },
+    "lark-calendar": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "16387707dc48df235314f548e9db426d09781358904345bae2021941a00b4272"
+    },
+    "lark-contact": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "c203c9b48b98740733c1fcf754818a54b9fc11e7eb4517ad092cfad273e0e0c6"
+    },
+    "lark-doc": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "bd3bcb9668ff3f6fb13999f4aec815aacfd7fdb5573787247546346488158802"
+    },
+    "lark-drive": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "06798f68b7dd65a707fd703c80e7ceed5b4cc7499aec5a61fbe513deed32cdfe"
+    },
+    "lark-event": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "b4829a478c925055ecdb96b0b5512e34985738c7f3735e0c038ad48182494f44"
+    },
+    "lark-im": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "90ccc82c7fab9dbe0d4c1351286f04d7272f95db46130c2158dfa4be6098c17b"
+    },
+    "lark-mail": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "cb84e31702249ec96afefcedb16ed126cee1e9491335fc953d1ce09db25b66ac"
+    },
+    "lark-markdown": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "1e9942ccf77a9578f547d096cc1f74f688cff68cc8ce309610e90026216ad2b7"
+    },
+    "lark-minutes": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "3de1f1de96b1166aa8274be9e54d68a497532b93743a386a3a28769a2ff2c9f7"
+    },
+    "lark-note": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "b17b5a37c3b8c2c5dbbbe527eb348695f92b649b3c674ba9eded06eb71546633"
+    },
+    "lark-okr": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "e09e14ed6588fb042203a94bb028f367adf4048b167db1a1ce3dd1bc6259cea4"
+    },
+    "lark-openapi-explorer": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "a49ad0ad41b4bdeec9f5ccae6d5f6fba7b128fae0b0f428fde7df94cda6e6555"
+    },
+    "lark-shared": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "a3a2117b0c14bd6724f3b198512ec0b3867dd27f80d732ebdf511dd703ed3727"
+    },
+    "lark-sheets": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "8935854248fd8d0b05ccb90cd288646960b787cb8e0c7d63dce527680b5d33bf"
+    },
+    "lark-skill-maker": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "78e2f8725d2525c846bd1fd07d82bdc718be4c382b9971d3d74ffa14d3e2b7c5"
+    },
+    "lark-slides": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "c014abacda85f6c4bac960fb3a4e96c56179e4344cd05dfb16c1c9b313b08100"
+    },
+    "lark-task": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "76a89ecebfb91cc3ee8920f850bedff369227683d606b34909bec80326fd2f93"
+    },
+    "lark-vc": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "838e0732e09810a08ec81a1a6151f3ae3ca48ce236bff1c27aed984ddd282503"
+    },
+    "lark-vc-agent": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "9abd98edc7d031bdd020d83b624bd858ccb0d4733ba8e42f2577204bbc714088"
+    },
+    "lark-whiteboard": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "82d90dc98f172f5ffa7a9bfa0f998a140bac2bd2203e8cd266ac8017faf8a630"
+    },
+    "lark-wiki": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "e93d76303d4fa541e4472327997b82be005fa079e2ebe54caa6d646e1ce684fe"
+    },
+    "lark-workflow-meeting-summary": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "93ac51ac7fc01717794d6f073149a228fc0cd447f74c9ec27be19c5f86d4ca07"
+    },
+    "lark-workflow-standup-report": {
+      "source": "open.feishu.cn",
+      "sourceType": "well-known",
+      "computedHash": "aa3abd39e90c8150a6d152d56a33da71e883baacde3e4a2bc51b5289fddcd8a2"
+    }
+  }
+}
